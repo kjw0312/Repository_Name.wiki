@@ -1,3 +1,2 @@
-Welcome to the Repository_Name wiki!
-
+Welcome to the Repository_Name wiki!  
 Main page
